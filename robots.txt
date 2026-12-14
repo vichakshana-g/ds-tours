@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stately-custard-a26c97.netlify.app/sitemap.xml
